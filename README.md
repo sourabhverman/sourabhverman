@@ -9,7 +9,7 @@
 
 ## 👨‍💻 About Me
 - 🎓 B.Tech (ECE) from **IIIT Bhagalpur**
-- 💼 Associate Software Development Engineer (ASDE)
+- 💼 Software Engineer - AI
 - 🤖 Working on **AI-powered compliance & automation agents**
 - ☁️ Deploying scalable systems on **Google Cloud Platform**
 - 🧩 Strong in **Python, TypeScript, C++, Java, SQL**
