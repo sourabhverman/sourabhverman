@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Sourabh Verma</h1>
 
-<h3 align="center">Founding Engineer @ zHeight | AI Systems Engineer | Backend Developer</h3>
+<h3 align="center">Software Engineer | AI & Backend Developer</h3>
 
 <p align="center">
-  Building production-grade AI systems that combine LLMs, RAG, automation, and deterministic software.
+  Building AI-powered products, automation systems, and scalable backend solutions.
 </p>
 
 <p align="center">
@@ -16,175 +16,42 @@
 
 ## 👨‍💻 About Me
 
-* 🚀 **Founding Engineer @ zHeight**
-* 🤖 Building **AI-powered compliance, automation, and agentic systems**
-* 🧠 Working with **LLMs, RAG, embeddings, vision models, and AI agents**
-* ⚙️ Building **MCP servers and tool-based AI workflows**
-* 🏗️ Working on AI systems for **building-code compliance and architectural plans**
-* ☁️ Deploying production workloads on **Google Cloud Platform**
-* 🔧 Strong backend focus with **Python, FastAPI, TypeScript, Java, C++, and SQL**
-* 🎓 B.Tech in Electronics & Communication Engineering from **IIIT Bhagalpur**
+* 🤖 Software Engineer focused on **AI, backend systems, and automation**
+* 🧠 Building with **LLMs, RAG, AI Agents, MCP, and Vision**
+* 🏗️ Working on AI solutions for **AEC, compliance, and automation**
+* ☁️ Experience with **Google Cloud and production systems**
+* ⚙️ Backend development with **Python, FastAPI, Java, and TypeScript**
+* 🎓 B.Tech in Electronics & Communication Engineering — **IIIT Bhagalpur**
 
 ---
-
-## 🔥 What I'm Building
-
-### 🏗️ AI Building Code Compliance
-
-An AI-powered compliance engine that analyzes architectural plans and evaluates them against building-code requirements.
-
-**Focus areas:**
-
-* PDF & architectural-plan understanding
-* Vision-based extraction
-* Building-code rule evaluation
-* RAG-based knowledge retrieval
-* Deterministic rule engines
-* AI-generated compliance explanations
-* Automated pass/fail evaluation
-* Google Cloud deployment
-
-**Stack:** `Python` `FastAPI` `LLMs` `RAG` `Vision` `Embeddings` `GCP`
-
----
-
-### 🧠 Residential Code MCP Server
-
-A production-oriented **Model Context Protocol (MCP)** server for exposing building-code knowledge and rule evaluation to AI agents.
-
-**Features:**
-
-* 🔎 Semantic rule search
-* 📚 Rule retrieval and validation
-* 🧩 Rule-pack management
-* 🗃️ SQLite FTS5
-* 🧠 Vector/semantic indexing
-* ⚡ FastAPI + FastMCP
-* 🤖 Claude / AI-agent integration
-
-**Stack:** `Python` `FastMCP` `SQLite FTS5` `Embeddings` `ONNX` `RAG`
-
----
-
-### 🏠 AI + CAD / Revit Automation
-
-Building an AI-to-CAD pipeline where LLMs interpret architectural information while deterministic geometry engines enforce correctness.
-
-**Pipeline:**
-
-`PDF → AI Extraction → Geometry Validation → MCP → Revit / AutoCAD`
-
-The system focuses on preventing AI hallucinations by separating:
-
-* 📐 Dimensional authority
-* 🧩 Topology authority
-* 🧮 Geometric constraints
-* 🤖 AI reasoning
-* ✅ Deterministic validation
-
----
-
-### 💼 QTC — Quote to Cash Automation
-
-An AI-assisted workflow platform designed to automate the journey from:
-
-**Lead → Contract → E-Signature → Milestones → Invoice → Payment**
-
-Includes AI-powered workflow actions, contract generation, templates, knowledge-base context, and payment workflows.
-
-**Stack:** `React` `TypeScript` `AI Agents` `Supabase` `REST APIs`
-
----
-
-## 🚀 Featured Projects
-
-| Project                             | Description                                                                         | Tech                                |
-| ----------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------- |
-| 🏗️ **AI Building Code Compliance** | AI agent for evaluating architectural plans against building codes                  | Python, LLMs, Vision, RAG, GCP      |
-| 🧠 **Residential Code MCP**         | MCP server exposing building-code search and validation tools to AI agents          | Python, FastMCP, SQLite, Embeddings |
-| 🤖 **AI + CAD Automation**          | AI pipeline for architectural plan generation and deterministic geometry validation | Python, MCP, Revit, AutoCAD         |
-| 💼 **QTC Platform**                 | AI-assisted quote-to-cash automation platform                                       | React, TypeScript, AI, Supabase     |
-| 📊 **Pipeline Agent — Forsys**      | AI-powered pipeline intelligence and automation                                     | TypeScript, Salesforce              |
-| 👥 **People Hub Pro**               | Internal people management platform                                                 | TypeScript                          |
-| 🌐 **Polygon Netflow Indexer**      | High-performance network-flow indexing system                                       | Rust                                |
-
----
-
-## 🧠 AI Engineering
-
-```text
-LLMs
-├── OpenAI
-├── Claude
-├── Gemini
-└── Ollama
-
-AI Systems
-├── RAG
-├── Agentic Workflows
-├── Tool Calling
-├── MCP
-├── Embeddings
-├── Semantic Search
-└── Vision Models
-
-Knowledge Systems
-├── Vector Search
-├── SQLite FTS5
-├── Chroma
-├── Metadata Filtering
-└── Hybrid Retrieval
-```
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+**Languages**
 
 `Python` `TypeScript` `Java` `C++` `Rust` `JavaScript` `SQL`
 
-### AI / GenAI
+**AI / GenAI**
 
-`LLMs` `RAG` `AI Agents` `MCP` `Embeddings` `Semantic Search` `Vision Models` `Prompt Engineering`
+`LLMs` `RAG` `AI Agents` `MCP` `Embeddings` `Vision` `Semantic Search`
 
-### Backend
+**Backend**
 
 `FastAPI` `Node.js` `Spring Boot` `REST APIs` `Microservices`
 
-### Databases
+**Databases**
 
 `PostgreSQL` `MySQL` `Oracle` `SQLite` `Chroma`
 
-### Cloud & Infrastructure
+**Cloud & Tools**
 
-`Google Cloud Platform` `Cloud Run` `Cloud Storage` `IAM` `Docker` `Git`
+`GCP` `Cloud Run` `Cloud Storage` `Docker` `Git`
 
-### Frontend
+**Frontend**
 
-`React` `TypeScript` `AngularJS` `HTML` `CSS`
-
----
-
-## 🧩 Engineering Interests
-
-```text
-AI Agents
-   ↓
-LLM Reasoning
-   ↓
-Retrieval / RAG
-   ↓
-Tool Calling / MCP
-   ↓
-Deterministic Services
-   ↓
-Validation & QA
-   ↓
-Production Systems
-```
-
-I’m particularly interested in building AI systems where **LLMs are not the entire solution** — combining probabilistic AI with deterministic software, domain rules, validation, and scalable infrastructure.
+`React` `AngularJS` `HTML` `CSS`
 
 ---
 
@@ -197,20 +64,13 @@ I’m particularly interested in building AI systems where **LLMs are not the en
 
 ---
 
-## 📈 Current Focus
+## 🎯 Current Interests
 
-* 🤖 Production-grade **AI Agents**
-* 🧠 **RAG & semantic retrieval**
-* 🔌 **MCP-based AI tool ecosystems**
-* 🏗️ AI for **AEC / construction technology**
-* 📐 AI + **CAD / BIM automation**
-* ☁️ Scalable **GCP architectures**
-* ⚡ High-performance backend systems
-* 🔐 Reliable AI systems with validation and guardrails
+🤖 AI Agents • 🧠 RAG & LLMs • 🔌 MCP • 🏗️ AEC Tech • 📐 CAD/BIM Automation • ☁️ Cloud Systems • ⚙️ Backend Engineering
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/sourabh-verma23">
@@ -221,8 +81,6 @@ I’m particularly interested in building AI systems where **LLMs are not the en
   </a>
 </p>
 
----
-
 <p align="center">
-  <b>Building AI systems that don't just generate — they reason, validate, and execute.</b>
+  <b>Building practical AI systems that solve real-world problems.</b>
 </p>
